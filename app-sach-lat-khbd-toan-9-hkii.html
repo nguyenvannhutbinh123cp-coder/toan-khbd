@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kế hoạch bài dạy Toán 9 – Học kì II (2026 – 2027) – Nguyễn Văn Nhựt Bình</title>
+<meta name="claude:search" content="Sách lật kế hoạch bài dạy môn Toán lớp 9 học kì II năm học 2026 – 2027 theo từng tiết phân phối chương trình: in từng tiết, trình chiếu và tải bài giảng PowerPoint.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:radial-gradient(circle at 50% 30%,#4f8a76,#163c33);font-family:"Segoe UI",Roboto,Arial,sans-serif;color:#1d1d1f}
+body{display:flex;flex-direction:column}
+#bar{flex:none;display:flex;gap:6px;align-items:center;justify-content:center;flex-wrap:wrap;min-height:54px;background:#0d211c;color:#fff;padding:6px}
+#bar button,#bar select{border:0;border-radius:8px;background:#24463c;color:#fff;font-size:14px;padding:8px 11px;cursor:pointer;white-space:nowrap;font-family:inherit;max-width:100%}
+#bar button:hover,#bar select:hover{background:#356356}
+#bar button:disabled{opacity:.4;cursor:default}
+#bar .chinh{background:#c21f5b;font-weight:700}
+#num{font-size:13px;min-width:92px;text-align:center;white-space:nowrap}
+#stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;perspective:2800px;overflow:hidden}
+#wrap{position:relative;flex:none}
+#book{position:relative;width:1240px;height:877px;transform-style:preserve-3d}
+#book.one{width:620px}
+.page{position:absolute;top:0;width:620px;height:877px;background:#fff;overflow:hidden}
+.page.L{left:0;box-shadow:inset -20px 0 26px -20px rgba(0,0,0,.4),0 10px 34px rgba(0,0,0,.45)}
+.page.R{left:620px;box-shadow:inset 20px 0 26px -20px rgba(0,0,0,.4),0 10px 34px rgba(0,0,0,.45)}
+#book.one .page{left:0}
+.scan{width:100%;height:100%;object-fit:contain;display:block;cursor:zoom-in}
+.leaf{position:absolute;top:0;width:620px;height:877px;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.4,.1,.3,1);z-index:5}
+.leaf>.page{left:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.leaf>.page.back{transform:rotateY(180deg)}
+.fade{animation:vao .4s ease}@keyframes vao{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
+.bia{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:pointer}
+.pad{position:absolute;inset:0;padding:30px 30px}
+.pad h2{font-family:Cambria,"Times New Roman",serif;color:#0b6b4f;text-align:center;font-size:21px}
+.gach{width:120px;height:4px;margin:8px auto 14px;border-radius:2px;background:linear-gradient(90deg,#e8a400,#ff9dbd,#e8a400)}
+.hang{display:flex;align-items:center;gap:8px;border-bottom:1px dotted #e8c9a0;height:35px;font-size:13.5px}
+.hang b{flex:none;width:52px;border-radius:12px;background:#0b6b4f;color:#fff2b8;font-size:12px;text-align:center;padding:2px 0}
+.hang .t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;border:0;background:none;text-align:left;font:inherit;color:#2d2430}
+.hang .t:hover{color:#b81d5b;text-decoration:underline}
+.hang .c{flex:none;border:1px solid #e0316b;background:#fff0f4;color:#b81d5b;border-radius:12px;font-size:11.5px;padding:2px 9px;cursor:pointer}
+.hang i{flex:none;font-style:normal;color:#777;font-size:12px;width:30px;text-align:right}
+.ten{font-family:Cambria,"Times New Roman",serif;text-align:center;color:#0b6b4f}
+.khung{position:absolute;inset:24px;border:2px solid #e8a400;outline:1px solid #e8a400;outline-offset:5px}
+.so{position:absolute;bottom:46px;right:16px;font-size:11px;color:#999}
+.noi{position:absolute;bottom:8px;left:0;right:0;display:flex;gap:8px;justify-content:center;z-index:2}
+.noi button,.noi a{border:2px solid #ffd34d;background:#c21f5b;color:#fff;border-radius:20px;padding:4px 14px;font:700 13px "Segoe UI",Arial,sans-serif;cursor:pointer;text-decoration:none}
+.noi .in{background:#0b6b4f}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;z-index:30;overflow:auto;text-align:center;padding:14px}
+#modal img{width:100%;max-width:1100px;background:#fff;cursor:zoom-in}
+#modal>button{position:fixed;right:16px;top:10px;border:0;border-radius:8px;padding:9px 16px;cursor:pointer;font-size:14px}
+#modal.to img{width:220%;max-width:none;cursor:zoom-out}
+#modal.to{text-align:left}
+#goiy{display:none;flex:none;color:#fff;font-size:12px;text-align:center;padding:0 8px 8px;opacity:.85}
+@media (max-width:760px){#bar{gap:4px;min-height:0}#bar button,#bar select{font-size:12px;padding:6px 8px}#bFull{display:none}#num{min-width:60px;font-size:12px}#goiy{display:block}}
+#in{display:none}
+@media print{
+  @page{size:A4;margin:0}
+  html,body{height:auto;overflow:visible;background:#fff;display:block}
+  #bar,#stage,#modal,#goiy{display:none!important}
+  #in{display:block}
+  #in img{width:210mm;height:296mm;object-fit:contain;display:block;break-after:page}
+}
+</style>
+</head>
+<body>
+<div id="bar">
+  <button id="bBia">⏮ Bìa</button>
+  <button id="bMl">📑 Mục lục</button>
+  <button id="bTr">◀ Trước</button>
+  <span id="num"></span>
+  <button id="bSau">Sau ▶</button>
+  <select id="chon" aria-label="Chọn tiết"></select>
+  <button id="bChieu" class="chinh">▶ Trình chiếu</button>
+  <button id="bTai">⬇ Tải PPTx</button>
+  <button id="bIn">🖨 In tiết</button>
+  <button id="bFull">⛶ Toàn màn hình</button>
+</div>
+<div id="stage"><div id="wrap"><div id="book"></div></div></div>
+<div id="goiy">Vuốt ngang để lật trang · Chạm vào trang để phóng to cho dễ đọc</div>
+<div id="modal"><button>✕ Đóng</button><div></div></div>
+<div id="in"></div>
+<script>
+const DS=[["DS44","DS",44,"Bài 18. Hàm số y=ax2 (a≠0) (tiết 1/2)",8,"Toan9-HKII-DaiSo-Tiet44.pptx"],["DS45","DS",45,"Bài 18. Hàm số y=ax2 (a≠0) (tiết 2/2)",9,"Toan9-HKII-DaiSo-Tiet45.pptx"],["DS46","DS",46,"Bài 19. Phương trình bậc hai một ẩn (tiết 1/4)",8,"Toan9-HKII-DaiSo-Tiet46.pptx"],["DS47","DS",47,"Bài 19. Phương trình bậc hai một ẩn (tiết 2/4)",8,"Toan9-HKII-DaiSo-Tiet47.pptx"],["DS48","DS",48,"Bài 19. Phương trình bậc hai một ẩn (tiết 3/4)",7,"Toan9-HKII-DaiSo-Tiet48.pptx"],["DS49","DS",49,"Bài 19. Phương trình bậc hai một ẩn (tiết 4/4)",8,"Toan9-HKII-DaiSo-Tiet49.pptx"],["DS50","DS",50,"Luyện tập chung",8,"Toan9-HKII-DaiSo-Tiet50.pptx"],["DS51","DS",51,"Bài 20. Định lí Viète và ứng dụng (tiết 1/3)",7,"Toan9-HKII-DaiSo-Tiet51.pptx"],["DS52","DS",52,"Bài 20. Định lí Viète và ứng dụng (tiết 2/3)",8,"Toan9-HKII-DaiSo-Tiet52.pptx"],["DS53","DS",53,"Bài 20. Định lí Viète và ứng dụng (tiết 3/3)",7,"Toan9-HKII-DaiSo-Tiet53.pptx"],["DS54","DS",54,"Bài 21. Giải bài toán bằng cách lập phương trình (tiết 1/2)",8,"Toan9-HKII-DaiSo-Tiet54.pptx"],["DS55","DS",55,"Bài 21. Giải bài toán bằng cách lập phương trình (tiết 2/2)",7,"Toan9-HKII-DaiSo-Tiet55.pptx"],["DS56","DS",56,"Luyện tập chung",7,"Toan9-HKII-DaiSo-Tiet56.pptx"],["DS57","DS",57,"Bài tập cuối chương vi",8,"Toan9-HKII-DaiSo-Tiet57.pptx"],["DS58","DS",58,"Ôn tập giữa học kì ii (tiết 1/2)",10,"Toan9-HKII-DaiSo-Tiet58.pptx"],["DS59","DS",59,"Ôn tập giữa học kì ii (tiết 2/2)",8,"Toan9-HKII-DaiSo-Tiet59.pptx"],["DS60","DS",60,"Kiểm tra giữa học kì ii (tiết 1/2)",2,"Toan9-HKII-DaiSo-Tiet60.pptx"],["DS61","DS",61,"Bài 22. Bảng tần số và biểu đồ tần số (tiết 1/2)",9,"Toan9-HKII-DaiSo-Tiet61.pptx"],["DS62","DS",62,"Bài 22. Bảng tần số và biểu đồ tần số (tiết 2/2)",9,"Toan9-HKII-DaiSo-Tiet62.pptx"],["DS63","DS",63,"Bài 23. Bảng tần số tương đối (tiết 1/2)",9,"Toan9-HKII-DaiSo-Tiet63.pptx"],["DS64","DS",64,"Bài 23. Bảng tần số tương đối (tiết 2/2)",9,"Toan9-HKII-DaiSo-Tiet64.pptx"],["DS65","DS",65,"Luyện tập chung",9,"Toan9-HKII-DaiSo-Tiet65.pptx"],["DS66","DS",66,"Bài 24. Bảng tần số, tần số tương đối (tiết 1/3)",9,"Toan9-HKII-DaiSo-Tiet66.pptx"],["DS67","DS",67,"Bài 24. Bảng tần số, tần số tương đối (tiết 2/3)",9,"Toan9-HKII-DaiSo-Tiet67.pptx"],["DS68","DS",68,"Bài 24. Bảng tần số, tần số tương đối (tiết 3/3)",8,"Toan9-HKII-DaiSo-Tiet68.pptx"],["DS69","DS",69,"Bài tập cuối chương vii (tiết 1/2)",8,"Toan9-HKII-DaiSo-Tiet69.pptx"],["DS70","DS",70,"Bài tập cuối chương vii (tiết 2/2)",8,"Toan9-HKII-DaiSo-Tiet70.pptx"],["DS71","DS",71,"Bài 25. Phép thử ngẫu nhiên và không gian mẫu",10,"Toan9-HKII-DaiSo-Tiet71.pptx"],["DS72","DS",72,"Bài 26. Xác suất của biến cố liên quan tới phép thử (tiết 1/2)",9,"Toan9-HKII-DaiSo-Tiet72.pptx"],["DS73","DS",73,"Bài 26. Xác suất của biến cố liên quan tới phép thử (tiết 2/2)",8,"Toan9-HKII-DaiSo-Tiet73.pptx"],["DS74","DS",74,"Luyện tập chung",8,"Toan9-HKII-DaiSo-Tiet74.pptx"],["DS75","DS",75,"Hoạt động thực hành trải nghiệm:",7,"Toan9-HKII-DaiSo-Tiet75.pptx"],["DS76","DS",76,"Bài tập cuối chương viii (tiết 1/2)",7,"Toan9-HKII-DaiSo-Tiet76.pptx"],["DS77","DS",77,"Bài tập cuối chương viii (tiết 2/2)",7,"Toan9-HKII-DaiSo-Tiet77.pptx"],["DS78","DS",78,"Ôn tập học kì ii (tiết 1/3)",8,"Toan9-HKII-DaiSo-Tiet78.pptx"],["DS79","DS",79,"Ôn tập học kì ii (tiết 2/3)",8,"Toan9-HKII-DaiSo-Tiet79.pptx"],["DS80","DS",80,"Ôn tập học kì ii (tiết 3/3)",8,"Toan9-HKII-DaiSo-Tiet80.pptx"],["DS81","DS",81,"Kiểm tra cuối học kì ii (tiết 1/2)",2,"Toan9-HKII-DaiSo-Tiet81.pptx"],["DS82","DS",82,"Trả bài kiểm tra cuối học kì ii",7,"Toan9-HKII-DaiSo-Tiet82.pptx"],["HH30","HH",30,"Bài 27. Góc nội tiếp (tiết 1/2)",8,"Toan9-HKII-HinhHoc-Tiet30.pptx"],["HH31","HH",31,"Bài 27. Góc nội tiếp (tiết 2/2)",8,"Toan9-HKII-HinhHoc-Tiet31.pptx"],["HH32","HH",32,"Bài 28. Đường tròn ngoại tiếp và đường tròn (tiết 1/2)",9,"Toan9-HKII-HinhHoc-Tiet32.pptx"],["HH33","HH",33,"Bài 28. Đường tròn ngoại tiếp và đường tròn (tiết 2/2)",9,"Toan9-HKII-HinhHoc-Tiet33.pptx"],["HH34","HH",34,"Luyện tập chung",8,"Toan9-HKII-HinhHoc-Tiet34.pptx"],["HH35","HH",35,"Bài 29. Tứ giác nội tiếp (tiết 1/3)",8,"Toan9-HKII-HinhHoc-Tiet35.pptx"],["HH36","HH",36,"Bài 29. Tứ giác nội tiếp (tiết 2/3)",8,"Toan9-HKII-HinhHoc-Tiet36.pptx"],["HH37","HH",37,"Bài 29. Tứ giác nội tiếp (tiết 3/3)",7,"Toan9-HKII-HinhHoc-Tiet37.pptx"],["HH38","HH",38,"Bài 30. Đa giác đều (tiết 1/2)",8,"Toan9-HKII-HinhHoc-Tiet38.pptx"],["HH39","HH",39,"Bài 30. Đa giác đều (tiết 2/2)",9,"Toan9-HKII-HinhHoc-Tiet39.pptx"],["HH40","HH",40,"Luyện tập chung",8,"Toan9-HKII-HinhHoc-Tiet40.pptx"],["HH41","HH",41,"Bài tập cuối chương IX (tiết 1/2)",8,"Toan9-HKII-HinhHoc-Tiet41.pptx"],["HH42","HH",42,"Bài tập cuối chương IX (tiết 2/2)",7,"Toan9-HKII-HinhHoc-Tiet42.pptx"],["HH43","HH",43,"Ôn tập giữa học kì ii",11,"Toan9-HKII-HinhHoc-Tiet43.pptx"],["HH44","HH",44,"Bài 31. Hình trụ và hình nón (tiết 1/4)",9,"Toan9-HKII-HinhHoc-Tiet44.pptx"],["HH45","HH",45,"Bài 31. Hình trụ và hình nón (tiết 2/4)",8,"Toan9-HKII-HinhHoc-Tiet45.pptx"],["HH46","HH",46,"Kiểm tra giữa học kì ii (tiết 2/2)",2,"Toan9-HKII-HinhHoc-Tiet46.pptx"],["HH47","HH",47,"Bài 31. Hình trụ và hình nón (tiết 3/4)",8,"Toan9-HKII-HinhHoc-Tiet47.pptx"],["HH48","HH",48,"Bài 31. Hình trụ và hình nón (tiết 4/4)",9,"Toan9-HKII-HinhHoc-Tiet48.pptx"],["HH49","HH",49,"Bài 32. Hình cầu (tiết 1/2)",9,"Toan9-HKII-HinhHoc-Tiet49.pptx"],["HH50","HH",50,"Bài 32. Hình cầu (tiết 2/2)",9,"Toan9-HKII-HinhHoc-Tiet50.pptx"],["HH51","HH",51,"Luyện tập chung",8,"Toan9-HKII-HinhHoc-Tiet51.pptx"],["HH52","HH",52,"Bài tập cuối chương x",9,"Toan9-HKII-HinhHoc-Tiet52.pptx"],["HH53","HH",53,"Ôn tập học kì ii (tiết 1/2)",8,"Toan9-HKII-HinhHoc-Tiet53.pptx"],["HH54","HH",54,"Ôn tập học kì ii (tiết 2/2)",8,"Toan9-HKII-HinhHoc-Tiet54.pptx"],["HH55","HH",55,"Kiểm tra cuối học kì ii (tiết 2/2)",2,"Toan9-HKII-HinhHoc-Tiet55.pptx"],["HH56","HH",56,"Trả bài kiểm tra cuối học kì ii",7,"Toan9-HKII-HinhHoc-Tiet56.pptx"],["HH57","HH",57,"Hoạt động thực hành trải nghiệm: (tiết 1/2)",10,"Toan9-HKII-HinhHoc-Tiet57.pptx"],["HH58","HH",58,"Hoạt động thực hành trải nghiệm: (tiết 2/2)",8,"Toan9-HKII-HinhHoc-Tiet58.pptx"]];   // [mã, phần, tiết, tên bài, số trang, tệp pptx, tuần]
+const $=s=>document.querySelector(s), book=$('#book');
+function hoaXuan(x,y,r,loai,g){
+  const [canh,nhuy,vien]=loai==='mai'?['#ffc814','#e8620a','#e79c00']:['#ff8fb4','#c21f5b','#e8608f'];
+  let v='';
+  for(let k=0;k<5;k++) v+=`<path transform="rotate(${k*72})" d="M0 0C${-r*.75} ${-r*.35} ${-r*.6} ${-r*1.1} 0 ${-r}C${r*.6} ${-r*1.1} ${r*.75} ${-r*.35} 0 0Z" fill="${canh}" stroke="${vien}" stroke-width=".8"/>`;
+  for(let k=0;k<7;k++){const t=k*2*Math.PI/7, a=(r*.45*Math.cos(t)).toFixed(1), b=(r*.45*Math.sin(t)).toFixed(1); v+=`<path d="M0 0L${a} ${b}" stroke="${nhuy}" stroke-width=".9"/><circle cx="${a}" cy="${b}" r="${r*.07}" fill="${nhuy}"/>`;}
+  return `<g transform="translate(${x} ${y}) rotate(${g||0})">${v}<circle r="${r*.14}" fill="${nhuy}"/></g>`;
+}
+function canhXuan(loai){
+  const hoa=[[52,62,27,0],[112,82,19,20],[34,138,18,40],[150,52,13,10],[92,34,15,50],[30,212,12,15],[178,104,14,35],[74,112,11,5]];
+  return `<g fill="none" stroke="#7a4a2b" stroke-linecap="round">
+<path d="M-6 30C40 46 66 62 108 78S160 92 196 120" stroke-width="7"/>
+<path d="M14 -6C24 50 30 90 34 138S28 196 30 224" stroke-width="5"/>
+<path d="M62 60C84 44 110 52 152 50M36 100Q60 104 76 114" stroke-width="3"/></g>
+${[[78,70,-30],[136,100,35],[44,170,55],[128,58,-40],[182,112,20],[26,94,-60]].map(([x,y,g])=>`<path transform="translate(${x} ${y}) rotate(${g})" d="M0 0Q9 -9 22 0Q9 9 0 0Z" fill="#5fae4a"/>`).join('')}
+${[[196,121],[30,228],[168,47],[88,121]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="${loai==='mai'?'#e9b200':'#e8608f'}"/>`).join('')}
+${hoa.map(([x,y,r,g])=>hoaXuan(x,y,r,loai,g)).join('')}`;
+}
+const canhHoaRoi=()=>[[212,132,8,30,0],[410,128,7,-40,1],[62,300,9,50,1],[560,282,8,-20,0],[96,372,6,10,0],[528,360,7,70,1],[58,520,7,-55,0],[566,505,9,25,1],[150,640,7,35,1],[478,650,8,-30,0],[238,108,5,80,1],[392,106,5,15,0]].map(([x,y,r,g,m])=>`<path transform="translate(${x} ${y}) rotate(${g})" d="M0 0C${-r} ${-r*.5} ${-r*.7} ${-r*1.6} 0 ${-r*1.4}C${r*.7} ${-r*1.6} ${r} ${-r*.5} 0 0Z" fill="${m?'#ffc814':'#ff8fb4'}"/>`).join('');
+const buom=(x,y,c,g)=>`<g transform="translate(${x} ${y}) rotate(${g})"><path d="M0 0C-8 -24 -34 -20 -26 -3C-34 8 -14 22 0 4C14 22 34 8 26 -3C34 -20 8 -24 0 0Z" fill="${c}" opacity=".9"/><path d="M0 -6V14M0 -6L-7 -18M0 -6L7 -18" stroke="#5b3320" stroke-width="1.6" fill="none"/></g>`;
+const doiCo=`<path d="M0 800C90 752 200 820 320 806S530 748 620 790V877H0Z" fill="#b9e08a"/><path d="M0 832C130 800 230 862 360 838S540 816 620 836V877H0Z" fill="#7cc35a"/>`;
+
+
+const thoatKt=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+
+function biaTruoc(){
+  return `<svg class="bia" viewBox="0 0 620 877" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<defs>
+ <linearGradient id="nen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6f7ef"/><stop offset=".45" stop-color="#fffdf0"/><stop offset="1" stop-color="#e4f6d8"/></linearGradient>
+ <linearGradient id="la" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#149a70"/><stop offset="1" stop-color="#07513c"/></linearGradient>
+ <radialGradient id="sang" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe27a" stop-opacity=".65"/><stop offset="1" stop-color="#ffe27a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="620" height="877" fill="url(#nen)"/>
+<circle cx="310" cy="270" r="240" fill="url(#sang)"/>
+${doiCo}
+<rect x="14" y="14" width="592" height="849" rx="10" fill="none" stroke="#e8a400" stroke-width="3"/>
+<rect x="22" y="22" width="576" height="833" rx="6" fill="none" stroke="#0b6b4f" stroke-width="1" opacity=".6"/>
+${canhXuan('mai')}
+<g transform="translate(620 0) scale(-1 1)">${canhXuan('dao')}</g>
+${canhHoaRoi()}${buom(92,460,'#ff9f43',-18)}${buom(535,446,'#7b8cff',20)}
+<g fill="#07513c" font-size="14" letter-spacing="1"><text x="310" y="66">TRƯỜNG THCS</text><text x="310" y="86">VĨNH THẠNH TRUNG</text><text x="310" y="110" font-weight="800">TỔ TOÁN</text></g>
+<text x="310" y="212" fill="url(#la)" stroke="#fff" stroke-width="7" paint-order="stroke" font-size="44" font-weight="800" font-family="Cambria,serif">KẾ HOẠCH BÀI DẠY</text>
+<text x="310" y="292" fill="#c2185b" stroke="#fff" stroke-width="7" paint-order="stroke" font-size="74" font-weight="800" font-family="Cambria,serif">TOÁN 9</text>
+<rect x="190" y="314" width="240" height="56" rx="28" fill="#c2185b" stroke="#ffd34d" stroke-width="3"/><text x="310" y="353" fill="#fff" font-size="29" font-weight="800">HỌC KÌ II</text>
+<text x="310" y="404" fill="#07513c" font-size="21" font-weight="700">Năm học 2026 – 2027</text>
+<circle cx="310" cy="535" r="130" fill="url(#sang)"/>
+<g fill="none" stroke="#2f7d55" stroke-width="2" stroke-linejoin="round">
+ <circle cx="220" cy="535" r="72"/><path d="M158 571L250 469.5L292 535Z" stroke="#d6336c" stroke-width="2.5"/>
+ <ellipse cx="420" cy="478" rx="55" ry="15"/><path d="M365 478V575M475 478V575"/><path d="M365 575A55 15 0 0 0 475 575"/><path d="M365 575A55 15 0 0 1 475 575" stroke-dasharray="6 5"/>
+</g>
+<g fill="#d6336c"><circle cx="158" cy="571" r="4"/><circle cx="250" cy="469.5" r="4"/><circle cx="292" cy="535" r="4"/><circle cx="220" cy="535" r="3.5"/></g>
+<g fill="#24422c" font-family="Cambria,serif" font-style="italic"><text x="310" y="640" font-size="23">y = ax²   ·   ax² + bx + c = 0   ·   V = πR²h</text></g>
+<text x="310" y="674" fill="#07513c" font-size="16">68 tiết theo phân phối chương trình · kèm bài giảng trình chiếu</text>
+<rect x="110" y="712" width="400" height="90" rx="18" fill="#fff" opacity=".93" stroke="#e8a400" stroke-width="2"/>
+<text x="310" y="739" fill="#07513c" font-size="13" letter-spacing="4">GIÁO VIÊN</text>
+<text x="310" y="779" fill="#c2185b" font-size="31" font-weight="800" font-family="Cambria,serif">Nguyễn Văn Nhựt Bình</text>
+${hoaXuan(110,712,17,'dao',10)}${hoaXuan(510,802,17,'mai',0)}${hoaXuan(60,824,15,'mai',30)}${hoaXuan(560,826,15,'dao',0)}${hoaXuan(96,848,9,'dao',20)}${hoaXuan(522,846,9,'mai',15)}
+<text x="310" y="842" fill="#1f4d1f" font-size="13" font-weight="700">An Giang, Xuân Đinh Mùi 2027</text>
+</svg>`;
+}
+function biaSau(){
+  return `<svg class="bia" viewBox="0 0 620 877" font-family="Cambria,serif" text-anchor="middle">
+<rect width="620" height="877" fill="#eef9f2"/>${doiCo}
+<rect x="14" y="14" width="592" height="849" rx="10" fill="none" stroke="#e8a400" stroke-width="3"/>
+${canhXuan('mai')}<g transform="translate(620 0) scale(-1 1)">${canhXuan('dao')}</g>${canhHoaRoi()}${buom(310,265,'#ff9f43',0)}
+<text x="310" y="440" fill="#c2185b" font-size="30" font-weight="700">Chúc mừng năm mới!</text>
+<text x="310" y="486" fill="#07513c" font-size="18" font-style="italic">Một học kì dạy vui – học tốt.</text>
+<text x="310" y="730" fill="#07513c" font-size="19" font-weight="700">Nguyễn Văn Nhựt Bình</text>
+<text x="310" y="756" fill="#3b4a2f" font-size="14">Trường THCS Vĩnh Thạnh Trung · An Giang</text></svg>`;
+}
+const loiTua=`<div class="khung"></div><div class="pad ten" style="padding-top:90px">
+<p style="font-size:30px;font-weight:700;line-height:1.4">KẾ HOẠCH BÀI DẠY<br>TOÁN 9 – HỌC KÌ II</p>
+<div class="gach" style="margin-top:20px"></div>
+<p style="font-size:17px">Năm học 2026 – 2027<br>Đại số: tiết 44 – 82 · Hình học và Đo lường: tiết 30 – 58</p>
+<div style="margin:40px 56px 0;text-align:left;font-size:15px;line-height:2;color:#333">
+<p><b>▶ Trình chiếu:</b> mở bài giảng của tiết đang xem (cần mạng).</p>
+<p><b>⬇ Tải PPTx:</b> tải bài giảng về máy, dạy không cần mạng và sửa được.</p>
+<p><b>🖨 In tiết:</b> in riêng kế hoạch bài dạy của tiết đang xem.</p>
+<p><b>📑 Mục lục:</b> bấm tên bài để lật tới đúng tiết.</p></div>
+<p style="margin-top:70px;font-size:15px">Giáo viên</p><p style="font-size:25px;font-weight:700;margin-top:6px">Nguyễn Văn Nhựt Bình</p>
+<p style="font-size:15px;margin-top:6px">Tổ Toán – Trường THCS Vĩnh Thạnh Trung</p></div>`;
+
+// thứ tự trang: bìa, lời đầu, các trang mục lục, từng tiết, bìa sau
+const MOI=20, nhomML=[];
+['DS','HH'].forEach(p=>{const d=DS.map((x,i)=>i).filter(i=>DS[i][1]===p); for(let k=0;k<d.length;k+=MOI) nhomML.push([p,d.slice(k,k+MOI)]);});
+const trang=[{k:'bia'},{k:'tua'},...nhomML.map((g,n)=>({k:'ml',n}))], dau=[];
+DS.forEach((x,i)=>{dau.push(trang.length); for(let j=0;j<x[4];j++) trang.push({k:'khbd',t:i,j});});
+trang.push({k:'sau'});
+const cuoi=trang.length-1;
+
+const KHO={};
+const taiTiet=i=>KHO[i]??=fetch('khbd9-'+DS[i][0]+'.json').then(r=>{if(!r.ok)throw 0;return r.json();}).catch(e=>{delete KHO[i];throw e;});
+const nhanTiet=i=>(DS[i][1]==='DS'?'Đại số':'Hình')+' – tiết '+DS[i][2];
+
+function trangML(n){
+  const [p,ds]=nhomML[n];
+  return `<div class="pad"><h2>MỤC LỤC – ${p==='DS'?'ĐẠI SỐ':'HÌNH HỌC VÀ ĐO LƯỜNG'}</h2><div class="gach"></div>`+
+   ds.map(i=>`<div class="hang"><b>Tiết ${DS[i][2]}</b><button class="t" data-tiet="${i}" title="${thoatKt(DS[i][3])}">${thoatKt(DS[i][3])}</button><button class="c" data-chieu="${i}">▶ Chiếu</button><i>${dau[i]}</i></div>`).join('')+
+   `</div><span class="so">${n+2}</span>`;
+}
+function pageEl(i,side){
+  const d=document.createElement('div'); d.className='page '+side;
+  const p=trang[i];
+  if(!p){d.style.background='#eef6fb';return d;}
+  if(p.k==='bia') d.innerHTML=biaTruoc();
+  else if(p.k==='sau') d.innerHTML=biaSau();
+  else if(p.k==='tua') d.innerHTML=loiTua;
+  else if(p.k==='ml') d.innerHTML=trangML(p.n);
+  else{
+    const img=document.createElement('img'); img.className='scan'; img.alt=nhanTiet(p.t)+', trang '+(p.j+1); img.dataset.to=1;
+    taiTiet(p.t).then(a=>{img.src=a[p.j];},()=>{img.alt='Chưa tải được trang này. Kiểm tra mạng rồi lật lại.';});
+    d.appendChild(img);
+    if(p.j===0) d.insertAdjacentHTML('beforeend',`<div class="noi"><button data-chieu="${p.t}">▶ Trình chiếu bài giảng</button><button class="in" data-in="${p.t}">🖨 In tiết ${DS[p.t][2]}</button></div>`);
+  }
+  return d;
+}
+let at=0, one=false, busy=false, chonT=null;
+const leftOf=i=>one?i:(i===0?-1:(i%2?i:i-1));
+const don=i=>!one&&(i===0||(i===cuoi&&leftOf(i)===cuoi));
+function nhan(){
+  const l=leftOf(at);
+  if(at===0) return 'Bìa';
+  if(one||don(at)||l+1>cuoi) return `${at} / ${cuoi}`;
+  return `${l}–${l+1} / ${cuoi}`;
+}
+function tietDangXem(){
+  const l=leftOf(at), ds=(one?[at]:[l,l+1]).filter(i=>trang[i]&&trang[i].k==='khbd').map(i=>trang[i]);
+  if(!ds.length) return null;
+  if(chonT!==null && ds.some(p=>p.t===chonT)) return chonT;
+  // hai trang thuộc hai tiết: lấy tiết vừa bắt đầu
+  return ds[ds.length-1].t;
+}
+function capNhat(){
+  $('#num').textContent=nhan();
+  const t=tietDangXem();
+  $('#chon').value=t===null?'':t;
+  for(const b of ['#bChieu','#bTai','#bIn']) $(b).disabled=t===null;
+  $('#bChieu').textContent=t===null?'▶ Trình chiếu':'▶ Trình chiếu tiết '+DS[t][2];
+  $('#bIn').textContent=t===null?'🖨 In tiết':'🖨 In tiết '+DS[t][2];
+}
+function render(){
+  book.innerHTML='';
+  const l=leftOf(at);
+  if(one) book.appendChild(pageEl(at,'L'));
+  else if(don(at)){const c=pageEl(at,'R'); c.style.left='310px'; book.appendChild(c);}
+  else book.append(pageEl(l,'L'),pageEl(l+1,'R'));
+  capNhat();
+}
+function fade(){book.classList.remove('fade');void book.offsetWidth;book.classList.add('fade');}
+function go(dir){
+  if(busy)return;
+  chonT=null;
+  let t;
+  if(one) t=at+dir;
+  else if(at===0) t=dir>0?1:0;
+  else { t=leftOf(at)+2*dir; if(dir<0&&leftOf(at)===1) t=0; }
+  if(t<0||t>cuoi||t===at)return;
+  if(one||at===0||t===0||don(t)||don(at)){at=t;render();fade();return;}
+  busy=true;
+  const l=leftOf(at), leaf=document.createElement('div'); leaf.className='leaf';
+  book.innerHTML='';
+  if(dir>0){
+    book.append(pageEl(l,'L'),pageEl(t+1,'R'));
+    leaf.style.left='620px'; leaf.style.transformOrigin='left center';
+    const a=pageEl(l+1,'R'), b=pageEl(t,'L'); b.classList.add('back'); leaf.append(a,b);
+  }else{
+    book.append(pageEl(t,'L'),pageEl(l+1,'R'));
+    leaf.style.left='0'; leaf.style.transformOrigin='right center';
+    const a=pageEl(l,'L'), b=pageEl(t+1,'R'); b.classList.add('back'); leaf.append(a,b);
+  }
+  book.appendChild(leaf); void leaf.offsetWidth;
+  leaf.style.transform=`rotateY(${dir>0?-180:180}deg)`;
+  setTimeout(()=>{at=t;busy=false;render();},730);
+}
+function jump(i,t){ if(busy)return; chonT=t??null; at=i; render(); fade(); }
+function fit(){
+  const st=$('#stage'), W=st.clientWidth-20, H=st.clientHeight-24;
+  one=W/H<1.1;
+  book.classList.toggle('one',one);
+  const bw=one||don(at)&&W<700?620:1240, s=Math.min(W/bw,H/877), w=$('#wrap');
+  w.style.width=bw+'px'; w.style.height='877px'; w.style.transform=`scale(${s})`;
+  w.style.margin=`${-(877*(1-s))/2}px ${-(bw*(1-s))/2}px`;
+}
+$('#chon').innerHTML='<option value="">Chọn tiết…</option>'+[['DS','Đại số'],['HH','Hình học và Đo lường']].map(([p,t])=>`<optgroup label="${t}">`+DS.map((x,i)=>x[1]===p?`<option value="${i}">Tiết ${x[2]}. ${thoatKt(x[3])}</option>`:'').join('')+'</optgroup>').join('');
+$('#chon').style.width='210px';
+$('#chon').onchange=e=>{const v=e.target.value; e.target.blur(); if(v!=='') jump(dau[+v],+v);};
+const duongPptx=i=>new URL(DS[i][5],location.href).href;
+function chieu(i){window.open('https://view.officeapps.live.com/op/embed.aspx?src='+encodeURIComponent(duongPptx(i)),'_blank');}
+function taiVe(i){const a=document.createElement('a'); a.href=DS[i][5]; a.download=DS[i][5]; document.body.appendChild(a); a.click(); a.remove();}
+async function inTiet(i){
+  const o=$('#in');
+  try{const a=await taiTiet(i); o.innerHTML=a.map(s=>`<img src="${s}" alt="">`).join('');}
+  catch(e){alert('Chưa tải được tiết này. Kiểm tra mạng rồi bấm lại.');return;}
+  await Promise.all([...o.querySelectorAll('img')].map(x=>x.decode().catch(()=>{})));
+  print();
+}
+$('#bChieu').onclick=()=>chieu(tietDangXem());
+$('#bTai').onclick=()=>taiVe(tietDangXem());
+$('#bIn').onclick=()=>inTiet(tietDangXem());
+$('#bFull').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+$('#bBia').onclick=()=>jump(0); $('#bMl').onclick=()=>jump(2);
+$('#bTr').onclick=()=>go(-1); $('#bSau').onclick=()=>go(1);
+const dong=()=>$('#modal').style.display='none';
+document.addEventListener('click',e=>{
+  const c=e.target.closest('[data-chieu]'); if(c){chieu(+c.dataset.chieu);return;}
+  const n=e.target.closest('[data-in]'); if(n){inTiet(+n.dataset.in);return;}
+  const t=e.target.closest('[data-tiet]'); if(t){const i=+t.dataset.tiet; jump(dau[i],i);return;}
+  const tr=e.target.closest('img[data-to]');
+  if(tr){const m=$('#modal'); $('#modal div').innerHTML=`<img src="${tr.src}" alt="">`; m.classList.remove('to'); m.style.display='block'; m.scrollTop=0; m.scrollLeft=0; return;}
+  if(e.target.matches('#modal img')){$('#modal').classList.toggle('to');return;}
+  if(e.target.closest('#modal')){dong();return;}
+  if(at===0&&e.target.closest('.bia')) go(1);
+});
+addEventListener('keydown',e=>{
+  if(e.key==='Escape')dong();
+  if($('#modal').style.display==='block'||e.target.tagName==='SELECT')return;
+  if(e.key==='ArrowRight'||e.key==='PageDown')go(1);
+  if(e.key==='ArrowLeft'||e.key==='PageUp')go(-1);
+});
+let sx=null; addEventListener('touchstart',e=>sx=e.touches.length===1&&(!window.visualViewport||visualViewport.scale<1.05)?e.touches[0].clientX:null,{passive:true});
+addEventListener('touchend',e=>{if(sx===null||$('#modal').style.display==='block'||e.target.closest('#bar'))return; const d=e.changedTouches[0].clientX-sx; sx=null; if(Math.abs(d)>60)go(d<0?1:-1);},{passive:true});
+addEventListener('resize',()=>{if(!busy){fit();render();}});
+fit(); render();
+</script>
+</body>
+</html>
